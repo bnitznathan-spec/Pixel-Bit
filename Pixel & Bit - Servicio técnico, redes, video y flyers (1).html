@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Pixel & Bit | Servicio técnico, redes, video y flyers</title>
+<meta name="claude:search" content="Página de Pixel & Bit, un negocio de servicio técnico de PC y redes, edición de video y flyers. Estilo negro y blanco con detalles pixelados y un control de videojuego. Incluye lista de precios en guaraníes, servicios, forma de trabajo y contacto directo por WhatsApp y correo.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#000;--surface:#0D0D0D;--ink:#FFF;--muted:#B5B5B5;--line:#3A3A3A;--accent:#FFF;--accent-ink:#000;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#000;--surface:#0D0D0D;--ink:#FFF;--muted:#B5B5B5;--line:#3A3A3A;--accent:#FFF;--accent-ink:#000}}
+:root[data-theme="dark"]{--bg:#000;--surface:#0D0D0D;--ink:#FFF;--muted:#B5B5B5;--line:#3A3A3A;--accent:#FFF;--accent-ink:#000}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 1.05rem/1.65 "Poppins",system-ui,sans-serif}
+h1,h2,h3{font-family:"Poppins",system-ui,sans-serif;margin:0;line-height:1.15}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.logo{font:700 1.15rem "Poppins",system-ui,sans-serif;letter-spacing:.28em;text-decoration:none}
+nav a{margin-left:22px;text-decoration:none;color:var(--muted);font-size:.92rem}
+nav a:hover{color:var(--ink)}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:14px 26px;font:600 1rem "Poppins",system-ui,sans-serif;text-decoration:none;border:2px solid var(--accent);cursor:pointer;border-radius:0;box-shadow:6px 6px 0 var(--line)}
+.btn:active{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--line)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding:52px 0 76px}
+.hero h1{font-size:clamp(2.2rem,5.6vw,3.8rem);font-weight:700;letter-spacing:-.02em}
+.hero p{color:var(--muted);max-width:44ch;margin:22px 0 32px}
+.cta{display:flex;gap:18px;flex-wrap:wrap}
+.pad{width:100%;height:auto;shape-rendering:crispEdges}
+.pad .body{fill:var(--bg);stroke:var(--ink);stroke-width:6;stroke-linejoin:miter}
+.pad .k{fill:var(--ink)}
+.pad{animation:blink 1.2s steps(2,end) 3}
+@keyframes blink{50%{opacity:.35}}
+section{padding:64px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(1.7rem,4vw,2.4rem);font-weight:700;margin-bottom:30px}
+.svc{display:grid;grid-template-columns:1fr 1.4fr;gap:8px 40px;padding:22px 0;border-bottom:1px solid var(--line)}
+.svc:first-of-type{padding-top:0}
+.svc h3{font-size:1.25rem;font-weight:600}
+.svc p{margin:0;color:var(--muted)}
+.svc.next{border:2px dashed var(--line);padding:22px;margin-top:28px}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-weight:600;padding:0 0 14px;border-bottom:2px solid var(--ink)}
+th:last-child,td:last-child{text-align:right;white-space:nowrap}
+td{padding:16px 0;border-bottom:1px solid var(--line)}
+td:last-child{font-weight:600}
+.note{color:var(--muted);font-size:.92rem;margin-top:18px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:0;margin:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;border-top:3px solid var(--ink);padding-top:14px}
+.steps li::before{content:counter(s);font:700 1.5rem "Poppins",system-ui,sans-serif;display:block}
+.steps strong{display:block;margin:2px 0;font-weight:600}
+.steps span{color:var(--muted);font-size:.93rem}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.contact p{color:var(--muted);max-width:40ch}
+.data{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:6px}
+.data b{font-weight:600}
+form{background:var(--surface);border:2px solid var(--ink);padding:24px;display:grid;gap:14px;box-shadow:8px 8px 0 var(--line)}
+label{font-weight:600;font-size:.93rem;display:grid;gap:6px}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:0;padding:12px;width:100%}
+textarea{min-height:100px;resize:vertical}
+footer{padding:28px 0 44px;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
+@media (max-width:780px){
+.hero,.contact,.svc{grid-template-columns:1fr}
+.steps{grid-template-columns:1fr 1fr}
+nav a:not(.keep){display:none}
+.hero{padding-top:20px}
+.pad{max-width:260px}
+}
+@media (prefers-reduced-motion:reduce){.pad{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<a class="logo" href="#inicio">PIXEL &amp; BIT</a>
+<nav><a href="#servicios">Servicios</a><a href="#precios">Precios</a><a class="keep" href="#contacto">Contacto</a></nav>
+</header>
+
+<main id="inicio">
+<div class="hero">
+<div>
+<h1>Tu equipo funcionando. Tu marca bien presentada.</h1>
+<p>Servicio técnico de PC y redes, edición de video y flyers para personas y negocios en Itauguá y alrededores.</p>
+<div class="cta">
+<a class="btn" id="wa1" href="#contacto">Escribir por WhatsApp</a>
+<a class="btn ghost" href="#precios">Ver precios</a>
+</div>
+</div>
+<svg class="pad" viewBox="0 0 200 110" role="img" aria-label="Control de videojuego en estilo pixelado">
+<path class="body" d="M30 10H170V20H180V30H190V80H180V90H160V80H150V70H50V80H40V90H20V80H10V30H20V20H30Z"/>
+<rect class="k" x="35" y="38" width="30" height="10"/><rect class="k" x="45" y="28" width="10" height="30"/>
+<rect class="k" x="80" y="46" width="14" height="6"/><rect class="k" x="100" y="46" width="14" height="6"/>
+<rect class="k" x="135" y="32" width="12" height="12"/><rect class="k" x="153" y="46" width="12" height="12"/>
+</svg>
+</div>
+
+<section id="servicios">
+<h2>Servicios</h2>
+<div class="svc"><h3>Servicio técnico de PC</h3><p>Mantenimiento de PC y notebook, backups, formateo e instalación de programas y paquete Office.</p></div>
+<div class="svc"><h3>Redes</h3><p>Instalación y configuración de wifi y cableado, y solución de cortes y lentitud.</p></div>
+<div class="svc"><h3>Edición de video</h3><p>Edición para redes, eventos y promociones, lista para publicar.</p></div>
+<div class="svc"><h3>Flyers y diseño</h3><p>Flyers y piezas para redes con tu marca, listos para imprimir o compartir.</p></div>
+<div class="svc next"><h3>En camino: sitios web y software</h3><p>Pronto haré páginas web y programas a medida para empresas. Si tienes una idea, cuéntamela.</p></div>
+</section>
+
+<section id="precios">
+<h2>Precios</h2>
+<table>
+<thead><tr><th>Servicio</th><th>Monto</th></tr></thead>
+<tbody>
+<tr><td>Mantenimiento de PC</td><td>250.000 Gs</td></tr>
+<tr><td>Mantenimiento de notebook</td><td>350.000 Gs</td></tr>
+<tr><td>Servicio de backup preventivo (sin formatear)</td><td>70.000 Gs</td></tr>
+<tr><td>Formateo + backup estándar (50 a 100 GB)</td><td>150.000 Gs</td></tr>
+<tr><td>Backup grande (más de 100 GB), adicional al backup preventivo</td><td>+50.000 Gs</td></tr>
+<tr><td>Edición de video + 10 flyers</td><td>150.000 Gs</td></tr>
+<tr><td>Instalación de paquete Office</td><td>80.000 Gs</td></tr>
+</tbody>
+</table>
+<p class="note">Para redes y otros trabajos, escríbeme y te paso un presupuesto.</p>
+</section>
+
+<section id="proceso">
+<h2>Cómo trabajo</h2>
+<ol class="steps">
+<li><strong>Me cuentas</strong><span>Qué necesitas o qué falla, por WhatsApp.</span></li>
+<li><strong>Presupuesto</strong><span>Te digo el precio antes de empezar.</span></li>
+<li><strong>Trabajo</strong><span>Hago el servicio y te mantengo al tanto.</span></li>
+<li><strong>Entrega</strong><span>Revisamos juntos que todo quede bien.</span></li>
+</ol>
+</section>
+
+<section id="contacto">
+<div class="contact">
+<div>
+<h2>Hablemos</h2>
+<p>Cuéntame qué necesitas y te respondo por WhatsApp con una propuesta.</p>
+<ul class="data">
+<li><b>WhatsApp:</b> <a href="https://wa.me/595993382260">+595 993 382 260</a></li>
+<li><b>Correo:</b> <a href="mailto:bnitznathan@gmail.com">bnitznathan@gmail.com</a></li>
+<li><b>Ubicación:</b> Itauguá, Paraguay</li>
+</ul>
+</div>
+<form id="f">
+<label>Tu nombre<input id="n" required autocomplete="name"></label>
+<label>Servicio
+<select id="s">
+<option>Mantenimiento de PC o notebook</option>
+<option>Backup o formateo</option>
+<option>Instalación de Office</option>
+<option>Redes</option>
+<option>Edición de video y flyers</option>
+<option>Sitio web o software</option>
+</select></label>
+<label>Mensaje<textarea id="m" placeholder="Cuéntame brevemente qué necesitas"></textarea></label>
+<button class="btn" type="submit">Enviar por WhatsApp</button>
+</form>
+</div>
+</section>
+</main>
+
+<footer>© Pixel &amp; Bit. Natanael Benitez, Itauguá, Paraguay.</footer>
+</div>
+<script>
+var WHATSAPP = "595993382260";
+document.getElementById("wa1").href = "https://wa.me/" + WHATSAPP;
+document.getElementById("f").addEventListener("submit", function(e){
+  e.preventDefault();
+  var t = "Hola, soy " + document.getElementById("n").value +
+    ". Me interesa: " + document.getElementById("s").value + ". " +
+    document.getElementById("m").value;
+  window.open("https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(t), "_blank", "noopener");
+});
+</script>
+</body>
+</html>
